@@ -31,3 +31,8 @@ typing-extensions>=4.5.0
 
 # Model Export
 tensorflowjs>=4.0.0
+
+# Pipeline v4 export
+tf2onnx>=1.16.0
+onnx>=1.16.0
+onnxruntime>=1.18.0
